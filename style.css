@@ -1,0 +1,162 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    color:#152239 ;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 1140px;
+    margin: 0px auto;
+}
+
+header {
+    background-color: #75A1AE;
+    padding: 20px 40px;
+    display: inline-block;
+    width: 600px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.malumotlar{
+    display: inline-block;
+    margin-left: 20px;
+}
+
+h3 {
+    color: rgb(23, 23, 61);
+    margin-bottom: 10px;
+}
+
+p, a {
+    margin-bottom: 10px;
+}
+
+a {
+    font-weight: 700;
+    color: #171e3c;
+}
+
+main {
+    background-color: #FBF3E8;
+    width: 600px;
+    padding: 15px 40px;
+}
+
+.section1{
+    margin-bottom: 30px;
+}
+
+.contentDiv, table {
+    display: inline-block;
+}
+
+.contentDiv {
+    width: 250px;
+    margin-left: 50px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+
+table {
+    border-collapse: collapse;
+    border: 1px solid #b5b5b5;
+    border-radius: 10px;
+}
+
+th, td {
+    
+    padding: 10px;
+    
+}
+
+th {
+    background-color: #75A1AE;
+    
+}
+
+.kun {
+    border-radius: 10px 0px 0px 0px;
+    border: 1px solid #b5b5b5;
+}
+
+.fan {
+    border-radius: 0px 10px 0px 0px;
+    border: 1px solid #b5b5b5;
+}
+
+td {
+    background-color: white;
+    border: 1px solid #b5b5b5;
+}
+
+.leftside, form {
+    display: inline-block;
+    width: 250px;
+}
+
+form {
+    width: 250px;
+    vertical-align: top;
+    margin-left: 15px;
+}
+
+label, input {
+    display: block;
+    width: 100%;
+    padding: 5px;
+}
+
+textarea {
+    width: 100%;
+}
+
+.manzara{
+    width: 250px;
+    border-radius: 10px;
+}
+
+.leftside ul {
+    padding: 10px;
+    background-color: white;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.leftside ul li {
+    margin-bottom: 10px;
+}
+
+form {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+
+}
+
+button {
+    color: white;
+    background-color: #152239;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
